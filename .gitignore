@@ -1,0 +1,21 @@
+# Binaries
+main
+*.exe
+*.out
+
+# Environment variables (passwords!)
+.env
+
+# Database files
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go
+vendor/
